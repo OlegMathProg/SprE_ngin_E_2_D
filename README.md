@@ -66,7 +66,7 @@ Executable demo(SprE_ngin_E_2_D.exe) is included, so run-n-fun.
 Screenshots:
 
    0. Editor mode:
-<img width="1562" height="897" alt="image" src="https://github.com/user-attachments/assets/31115c4a-cbf9-414f-97bc-904ba1971bbd" />
+<img width="1562" height="897" alt="Editor_Preview8" src="https://github.com/user-attachments/assets/a6b14a6e-bb6d-4939-9f01-8d09c9632aae" />
 
    1. Scene tree and object tags:
 <img width="1562" height="897" alt="image" src="https://github.com/user-attachments/assets/fd388e15-e13e-4941-ba13-9044131792e7" />
