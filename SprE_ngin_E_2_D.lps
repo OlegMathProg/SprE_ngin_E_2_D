@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Count="1" Active="Release">
+      <Item1 Name="Debug">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="SprE_ngin_E_2_D"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <Parsing>
+            <SyntaxOptions>
+              <IncludeAssertionCode Value="True"/>
+            </SyntaxOptions>
+          </Parsing>
+          <CodeGeneration>
+            <Checks>
+              <IOChecks Value="True"/>
+              <RangeChecks Value="True"/>
+              <OverflowChecks Value="True"/>
+              <StackChecks Value="True"/>
+            </Checks>
+            <VerifyObjMethodCallValidity Value="True"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <TrashVariables Value="True"/>
+              <UseValgrind Value="True"/>
+              <StripSymbols Value="True"/>
+              <UseExternalDbgSyms Value="True"/>
+            </Debugging>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+        </CompilerOptions>
+      </Item1>
+    </BuildModes>
+    <ManyBuildModesSelection Value="Release"/>
+    <Units Count="27">
+      <Unit0>
+        <Filename Value="SprE_ngin_E_2_D.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="24"/>
+        <UsageCount Value="200"/>
+      </Unit0>
+      <Unit1>
+        <Filename Value="Fast_Main.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="F_MainForm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="25676"/>
+        <CursorPos Y="31834"/>
+        <FoldState Value=" TLl*X6- p0r?42F]8jle2+04311v"/>
+        <UsageCount Value="200"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit1>
+      <Unit2>
+        <Filename Value="Hot_Keys.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="F_Hot_Keys"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="8"/>
+        <UsageCount Value="201"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit2>
+      <Unit3>
+        <Filename Value="Image_Editor.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="F_Image_Editor"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="9"/>
+        <UsageCount Value="200"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit3>
+      <Unit4>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="1634"/>
+        <CursorPos X="14" Y="1652"/>
+        <UsageCount Value="104"/>
+        <Loaded Value="True"/>
+      </Unit4>
+      <Unit5>
+        <Filename Value="Fast_AnimK.pas"/>
+        <EditorIndex Value="1"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit5>
+      <Unit6>
+        <Filename Value="Performance_Time.pas"/>
+        <EditorIndex Value="11"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit6>
+      <Unit7>
+        <Filename Value="Documentation.pas"/>
+        <EditorIndex Value="10"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit7>
+      <Unit8>
+        <Filename Value="Fast_Graphics.pas"/>
+        <EditorIndex Value="3"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit8>
+      <Unit9>
+        <Filename Value="Fast_SIMD.pas"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="1906"/>
+        <CursorPos X="9" Y="2178"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit9>
+      <Unit10>
+        <Filename Value="Fast_GL.pas"/>
+        <EditorIndex Value="2"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit10>
+      <Unit11>
+        <Filename Value="Fast_Threads.pas"/>
+        <EditorIndex Value="6"/>
+        <UsageCount Value="101"/>
+        <Loaded Value="True"/>
+      </Unit11>
+      <Unit12>
+        <Filename Value="Fast_UI.pas"/>
+        <EditorIndex Value="7"/>
+        <UsageCount Value="100"/>
+        <Loaded Value="True"/>
+      </Unit12>
+      <Unit13>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\inc\systemh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1120"/>
+        <CursorPos X="11" Y="1140"/>
+        <UsageCount Value="4"/>
+      </Unit13>
+      <Unit14>
+        <Filename Value="C:\Users\tania\AppData\Local\lazarus\onlinepackagemanager\packages\multithreadprocs\mtprocs.pas"/>
+        <UnitName Value="MTProcs"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="168"/>
+        <CursorPos X="15" Y="187"/>
+        <UsageCount Value="8"/>
+      </Unit14>
+      <Unit15>
+        <Filename Value="C:\lazarus\lcl\forms.pp"/>
+        <UnitName Value="Forms"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="794"/>
+        <CursorPos X="14" Y="813"/>
+        <UsageCount Value="7"/>
+      </Unit15>
+      <Unit16>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\inc\system.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="638"/>
+        <CursorPos X="3" Y="646"/>
+        <UsageCount Value="7"/>
+      </Unit16>
+      <Unit17>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\typinfo.pp"/>
+        <UnitName Value="TypInfo"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="986"/>
+        <CursorPos X="3" Y="994"/>
+        <UsageCount Value="2"/>
+      </Unit17>
+      <Unit18>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\objpas.pp"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="8" Y="35"/>
+        <UsageCount Value="7"/>
+      </Unit18>
+      <Unit19>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\inc\objpash.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="186"/>
+        <CursorPos X="23" Y="206"/>
+        <UsageCount Value="9"/>
+      </Unit19>
+      <Unit20>
+        <Filename Value="C:\lazarus\lcl\controls.pp"/>
+        <UnitName Value="Controls"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="175"/>
+        <CursorPos X="25" Y="196"/>
+        <UsageCount Value="1"/>
+      </Unit20>
+      <Unit21>
+        <Filename Value="C:\lazarus\lcl\stdctrls.pp"/>
+        <UnitName Value="StdCtrls"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1303"/>
+        <CursorPos X="32" Y="1322"/>
+        <UsageCount Value="10"/>
+      </Unit21>
+      <Unit22>
+        <Filename Value="C:\lazarus\lcl\comctrls.pp"/>
+        <UnitName Value="ComCtrls"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3690"/>
+        <CursorPos X="31" Y="3710"/>
+        <UsageCount Value="3"/>
+      </Unit22>
+      <Unit23>
+        <Filename Value="C:\lazarus\lcl\lcltype.pp"/>
+        <UnitName Value="LCLType"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="148"/>
+        <CursorPos X="3" Y="167"/>
+        <UsageCount Value="6"/>
+      </Unit23>
+      <Unit24>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\sysutils\sysstrh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="212"/>
+        <CursorPos X="10" Y="240"/>
+        <UsageCount Value="7"/>
+      </Unit24>
+      <Unit25>
+        <Filename Value="C:\lazarus\lcl\menus.pp"/>
+        <UnitName Value="Menus"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="316"/>
+        <CursorPos X="14" Y="333"/>
+        <UsageCount Value="11"/>
+      </Unit25>
+      <Unit26>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\objpas\classes\classesh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="95"/>
+        <CursorPos X="3" Y="114"/>
+        <UsageCount Value="11"/>
+      </Unit26>
+    </Units>
+    <JumpHistory Count="29" HistoryIndex="28">
+      <Position1>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1404" Column="21" TopLine="1382"/>
+      </Position1>
+      <Position2>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33193" Column="58" TopLine="33176"/>
+      </Position2>
+      <Position3>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33198" Column="65" TopLine="33182"/>
+      </Position3>
+      <Position4>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33208" Column="17" TopLine="33182"/>
+      </Position4>
+      <Position5>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33221" Column="30" TopLine="33137"/>
+      </Position5>
+      <Position6>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33178" Column="71" TopLine="33153"/>
+      </Position6>
+      <Position7>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="274" Column="62" TopLine="254"/>
+      </Position7>
+      <Position8>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33545" Column="40" TopLine="33245"/>
+      </Position8>
+      <Position9>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33341" Column="30" TopLine="33031"/>
+      </Position9>
+      <Position10>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33028" Column="3" TopLine="33027"/>
+      </Position10>
+      <Position11>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33094" Column="41" TopLine="33079"/>
+      </Position11>
+      <Position12>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33341" Column="29" TopLine="33217"/>
+      </Position12>
+      <Position13>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33099" Column="98" TopLine="33067"/>
+      </Position13>
+      <Position14>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="138" Column="5" TopLine="118"/>
+      </Position14>
+      <Position15>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33101" Column="33" TopLine="33073"/>
+      </Position15>
+      <Position16>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33099" Column="125" TopLine="33073"/>
+      </Position16>
+      <Position17>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1626" Column="68" TopLine="1617"/>
+      </Position17>
+      <Position18>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1630" Column="11" TopLine="1602"/>
+      </Position18>
+      <Position19>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1641" Column="36" TopLine="1626"/>
+      </Position19>
+      <Position20>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="2528" Column="36" TopLine="2319"/>
+      </Position20>
+      <Position21>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="2316" Column="44" TopLine="2283"/>
+      </Position21>
+      <Position22>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33369" Column="65" TopLine="33350"/>
+      </Position22>
+      <Position23>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1407" Column="43" TopLine="1391"/>
+      </Position23>
+      <Position24>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33369" Column="65" TopLine="33350"/>
+      </Position24>
+      <Position25>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="102" Column="29" TopLine="83"/>
+      </Position25>
+      <Position26>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1668" Column="43" TopLine="1641"/>
+      </Position26>
+      <Position27>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33363" Column="27" TopLine="33274"/>
+      </Position27>
+      <Position28>
+        <Filename Value="Fast_Main.pas"/>
+        <Caret Line="33367" Column="20" TopLine="33271"/>
+      </Position28>
+      <Position29>
+        <Filename Value="Fast_Scene_Tree.pas"/>
+        <Caret Line="1631" Column="3" TopLine="1628"/>
+      </Position29>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode="default"/>
+    </RunParams>
+    <HistoryLists Count="1">
+      <List0 Name="LaunchingApplication" Type="File" Count="1">
+        <Item1 Value="C:\Windows\system32\cmd.exe /C ${TargetCmdLine}"/>
+      </List0>
+    </HistoryLists>
+  </ProjectSession>
+  <Debugging>
+    <BreakPoints>
+      <Item>
+        <Kind Value="bpkData"/>
+        <WatchScope Value="wpsGlobal"/>
+        <WatchKind Value="wpkWrite"/>
+        <InitialEnabled Value="False"/>
+      </Item>
+    </BreakPoints>
+    <Watches>
+      <Item>
+        <Expression Value="  PRGBA(pixel_ptr)^.r:=lin_to_srgb_arr[srgb_to_lin_arr1[TRGBA(src_pix).r][PRGBA(pixel_ptr)^.r][alpha]];
+"/>
+      </Item>
+    </Watches>
+  </Debugging>
+</CONFIG>
